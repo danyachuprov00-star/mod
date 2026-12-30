@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:anvil",
+    "minecraft:anvil",
+    "minecraft:crafting_table",
+    "minecraft:crafting_table"
+  ],
+  "result": {
+    "id": "drillmod:sawmill",
+    "count": 1
+  }
+}

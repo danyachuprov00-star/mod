@@ -1,0 +1,5 @@
+{
+  "block.drillmod.drill": "Буровая установка",
+  "block.drillmod.sawmill": "Лесопилка",
+  "drillmod.fuel": "Топливо: %s"
+}
